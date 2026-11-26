@@ -93,7 +93,7 @@ hook.Add("PlayerFootstep", "CustomFootstep", function(ply, pos, foot, sound, vol
                 ply:EmitSound("clothes", 75, 100, 1, CHAN_GEARLAYER, 0, 3)
         else
             if israining then
-                -- ply:EmitSound(ply:KeyDown(IN_SPEED) and "wet.sprint" or "wet.walk")
+                -- ply:EmitSound(ply:KeyDown(IN_SPEED) and "concrete_wet.sprint" or "concrete_wet.run")
                 ply:EmitSound("wet_lyr")
             end
         end

@@ -654,7 +654,7 @@ sound.Add({
 
 sound.Add({
     name = "concrete_wet.run",
-    channel = CHAN_BODY,
+    channel = CHAN_WETLAYER,
     volume = 1,
     level = 80,
     pitch = {80, 110},
@@ -666,7 +666,7 @@ sound.Add({
 
 sound.Add({
     name = "concrete_wet.sprint",
-    channel = CHAN_BODY,
+    channel = CHAN_WETLAYER,
     volume = 1,
     level = 80,
     pitch = {80, 110},
